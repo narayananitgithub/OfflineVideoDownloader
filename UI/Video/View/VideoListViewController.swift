@@ -211,9 +211,14 @@ extension VideoListViewController: UITableViewDataSource, UITableViewDelegate {
     }
     
     private func playVideo(_ video: DownloadedVideo) {
-        guard let localPath = video.localPath,
-              FileManager.default.fileExists(atPath: localPath) else {
-            showErrorAlert("Video file not found")
+        guard let localPath = video.localPath else {
+            showErrorAlert("Video file path not found")
+            return
+        }
+        
+        // Check if file exists
+        if !FileManager.default.fileExists(atPath: localPath) {
+            showErrorAlert("Video file not found at: \(localPath)")
             return
         }
         
@@ -221,6 +226,15 @@ extension VideoListViewController: UITableViewDataSource, UITableViewDelegate {
         let player = AVPlayer(url: url)
         let playerViewController = AVPlayerViewController()
         playerViewController.player = player
+        
+        // Add observer for playback errors
+        NotificationCenter.default.addObserver(
+            forName: .AVPlayerItemFailedToPlayToEndTime,
+            object: player.currentItem,
+            queue: .main
+        ) { _ in
+            self.showErrorAlert("Failed to play video. The file may be corrupted or in an unsupported format.")
+        }
         
         present(playerViewController, animated: true) {
             player.play()

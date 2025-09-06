@@ -15,6 +15,8 @@
 		86CD217D2E6AAC0900F78612 /* BackgroundDownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86CD216E2E6A886D00F78612 /* BackgroundDownloadManager.swift */; };
 		86CD217E2E6AAC0E00F78612 /* CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86CD216F2E6A88B700F78612 /* CoreDataManager.swift */; };
 		86CD217F2E6AAC1400F78612 /*  DownloadedVideo+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86CD217A2E6A9FBA00F78612 /*  DownloadedVideo+Extensions.swift */; };
+		86CD21562E6A855700F78612 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 86CD21542E6A855700F78612 /* Main.storyboard */; };
+		86CD215E2E6A855900F78612 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 86CD215C2E6A855900F78612 /* LaunchScreen.storyboard */; };
 		86CD218C2E6AB28100F78612 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 86CD215A2E6A855900F78612 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
@@ -228,6 +230,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				86CD218C2E6AB28100F78612 /* Assets.xcassets in Resources */,
+				86CD21562E6A855700F78612 /* Main.storyboard in Resources */,
+				86CD215E2E6A855900F78612 /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

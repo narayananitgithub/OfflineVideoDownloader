@@ -8,6 +8,83 @@
 import UIKit
 import AVFoundation
 
+// MARK: - Circular Progress View
+class CircularProgressView: UIView {
+    private var progressLayer = CAShapeLayer()
+    private var trackLayer = CAShapeLayer()
+    
+    var progress: Float = 0.0 {
+        didSet {
+            updateProgress()
+        }
+    }
+    
+    var progressColor: UIColor = .systemBlue {
+        didSet {
+            progressLayer.strokeColor = progressColor.cgColor
+        }
+    }
+    
+    var trackColor: UIColor = .systemGray5 {
+        didSet {
+            trackLayer.strokeColor = trackColor.cgColor
+        }
+    }
+    
+    override init(frame: CGRect) {
+        super.init(frame: frame)
+        setupLayers()
+    }
+    
+    required init?(coder: NSCoder) {
+        super.init(coder: coder)
+        setupLayers()
+    }
+    
+    private func setupLayers() {
+        let center = CGPoint(x: bounds.midX, y: bounds.midY)
+        let radius = min(bounds.width, bounds.height) / 2 - 5
+        let circularPath = UIBezierPath(arcCenter: center, radius: radius, startAngle: -CGFloat.pi / 2, endAngle: 2 * CGFloat.pi - CGFloat.pi / 2, clockwise: true)
+        
+        // Track layer
+        trackLayer.path = circularPath.cgPath
+        trackLayer.fillColor = UIColor.clear.cgColor
+        trackLayer.strokeColor = trackColor.cgColor
+        trackLayer.lineWidth = 4
+        trackLayer.lineCap = .round
+        layer.addSublayer(trackLayer)
+        
+        // Progress layer
+        progressLayer.path = circularPath.cgPath
+        progressLayer.fillColor = UIColor.clear.cgColor
+        progressLayer.strokeColor = progressColor.cgColor
+        progressLayer.lineWidth = 4
+        progressLayer.lineCap = .round
+        progressLayer.strokeEnd = 0
+        layer.addSublayer(progressLayer)
+    }
+    
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        setupLayers()
+    }
+    
+    private func updateProgress() {
+        progressLayer.strokeEnd = CGFloat(progress)
+    }
+    
+    func animateProgress(to value: Float, duration: TimeInterval = 0.3) {
+        let animation = CABasicAnimation(keyPath: "strokeEnd")
+        animation.fromValue = progressLayer.strokeEnd
+        animation.toValue = value
+        animation.duration = duration
+        animation.timingFunction = CAMediaTimingFunction(name: .easeInEaseOut)
+        progressLayer.strokeEnd = CGFloat(value)
+        progressLayer.add(animation, forKey: "progressAnimation")
+        progress = value
+    }
+}
+
 protocol VideoTableViewCellDelegate: AnyObject {
     func didTapPauseResume(for video: DownloadedVideo)
     func didTapRetry(for video: DownloadedVideo)
@@ -28,6 +105,10 @@ class VideoTableViewCell: UITableViewCell {
     private let downloadTimeLabel = UILabel()
     private let fileSizeLabel = UILabel()
     private let statusIndicatorView = UIView()
+    
+    // Circular Progress Indicator
+    private let circularProgressView = CircularProgressView()
+    private let progressPercentageLabel = UILabel()
     
     override init(style: UITableViewCell.CellStyle, reuseIdentifier: String?) {
         super.init(style: style, reuseIdentifier: reuseIdentifier)
@@ -51,7 +132,7 @@ class VideoTableViewCell: UITableViewCell {
         contentView.addSubview(containerView)
         
         // Add all UI elements to container
-        [statusIndicatorView, titleLabel, statusLabel, progressView, progressLabel, actionButton, remainingDaysLabel, downloadTimeLabel, fileSizeLabel].forEach {
+        [statusIndicatorView, titleLabel, statusLabel, progressView, progressLabel, actionButton, remainingDaysLabel, downloadTimeLabel, fileSizeLabel, circularProgressView, progressPercentageLabel].forEach {
             $0.translatesAutoresizingMaskIntoConstraints = false
             containerView.addSubview($0)
         }
@@ -75,6 +156,15 @@ class VideoTableViewCell: UITableViewCell {
         
         fileSizeLabel.font = UIFont.systemFont(ofSize: 11)
         fileSizeLabel.textColor = .systemGray
+        
+        // Configure circular progress view
+        circularProgressView.progressColor = .systemBlue
+        circularProgressView.trackColor = .systemGray5
+        
+        // Configure progress percentage label
+        progressPercentageLabel.font = UIFont.boldSystemFont(ofSize: 12)
+        progressPercentageLabel.textColor = .systemBlue
+        progressPercentageLabel.textAlignment = .center
         
         // Configure progress view
         progressView.progressTintColor = .systemBlue
@@ -139,6 +229,16 @@ class VideoTableViewCell: UITableViewCell {
             fileSizeLabel.leadingAnchor.constraint(equalTo: downloadTimeLabel.trailingAnchor, constant: 16),
             fileSizeLabel.trailingAnchor.constraint(lessThanOrEqualTo: actionButton.leadingAnchor, constant: -12),
             
+            // Circular progress view
+            circularProgressView.centerYAnchor.constraint(equalTo: containerView.centerYAnchor),
+            circularProgressView.trailingAnchor.constraint(equalTo: actionButton.leadingAnchor, constant: -12),
+            circularProgressView.widthAnchor.constraint(equalToConstant: 50),
+            circularProgressView.heightAnchor.constraint(equalToConstant: 50),
+            
+            // Progress percentage label
+            progressPercentageLabel.centerXAnchor.constraint(equalTo: circularProgressView.centerXAnchor),
+            progressPercentageLabel.centerYAnchor.constraint(equalTo: circularProgressView.centerYAnchor),
+            
             // Action button
             actionButton.centerYAnchor.constraint(equalTo: containerView.centerYAnchor),
             actionButton.trailingAnchor.constraint(equalTo: containerView.trailingAnchor, constant: -12),
@@ -184,6 +284,14 @@ class VideoTableViewCell: UITableViewCell {
             progressView.isHidden = false
             progressLabel.text = "\(Int(video.downloadProgress * 100))%"
             progressLabel.isHidden = false
+            
+            // Circular progress
+            circularProgressView.isHidden = false
+            circularProgressView.progressColor = .systemBlue
+            circularProgressView.animateProgress(to: video.downloadProgress)
+            progressPercentageLabel.text = "\(Int(video.downloadProgress * 100))%"
+            progressPercentageLabel.isHidden = false
+            
             actionButton.setTitle("Pause", for: .normal)
             actionButton.backgroundColor = .systemOrange
             actionButton.isEnabled = true
@@ -196,6 +304,14 @@ class VideoTableViewCell: UITableViewCell {
             progressView.isHidden = false
             progressLabel.text = "\(Int(video.downloadProgress * 100))%"
             progressLabel.isHidden = false
+            
+            // Circular progress
+            circularProgressView.isHidden = false
+            circularProgressView.progressColor = .systemOrange
+            circularProgressView.animateProgress(to: video.downloadProgress)
+            progressPercentageLabel.text = "\(Int(video.downloadProgress * 100))%"
+            progressPercentageLabel.isHidden = false
+            
             actionButton.setTitle("Resume", for: .normal)
             actionButton.backgroundColor = .systemBlue
             actionButton.isEnabled = true
@@ -209,6 +325,13 @@ class VideoTableViewCell: UITableViewCell {
                 actionButton.backgroundColor = .systemGray
                 actionButton.isEnabled = false
                 statusIndicatorView.backgroundColor = .systemRed
+                
+                // Circular progress - expired
+                circularProgressView.isHidden = false
+                circularProgressView.progressColor = .systemRed
+                circularProgressView.animateProgress(to: 1.0)
+                progressPercentageLabel.text = "EXP"
+                progressPercentageLabel.isHidden = false
             } else {
                 statusLabel.text = "Ready to watch"
                 statusLabel.textColor = .systemGreen
@@ -216,6 +339,13 @@ class VideoTableViewCell: UITableViewCell {
                 actionButton.backgroundColor = .systemGreen
                 actionButton.isEnabled = true
                 statusIndicatorView.backgroundColor = .systemGreen
+                
+                // Circular progress - completed
+                circularProgressView.isHidden = false
+                circularProgressView.progressColor = .systemGreen
+                circularProgressView.animateProgress(to: 1.0)
+                progressPercentageLabel.text = "✓"
+                progressPercentageLabel.isHidden = false
             }
             progressView.isHidden = true
             progressLabel.isHidden = true
@@ -226,6 +356,14 @@ class VideoTableViewCell: UITableViewCell {
             statusLabel.textColor = .systemRed
             progressView.isHidden = true
             progressLabel.isHidden = true
+            
+            // Circular progress - failed
+            circularProgressView.isHidden = false
+            circularProgressView.progressColor = .systemRed
+            circularProgressView.animateProgress(to: 0.0)
+            progressPercentageLabel.text = "✗"
+            progressPercentageLabel.isHidden = false
+            
             actionButton.setTitle("Retry", for: .normal)
             actionButton.backgroundColor = video.retryCount >= 3 ? .systemGray : .systemRed
             actionButton.isEnabled = video.retryCount < 3
@@ -236,6 +374,14 @@ class VideoTableViewCell: UITableViewCell {
             statusLabel.textColor = .systemGray
             progressView.isHidden = true
             progressLabel.isHidden = true
+            
+            // Circular progress - queued
+            circularProgressView.isHidden = false
+            circularProgressView.progressColor = .systemGray
+            circularProgressView.animateProgress(to: 0.0)
+            progressPercentageLabel.text = "⏳"
+            progressPercentageLabel.isHidden = false
+            
             actionButton.setTitle("Start", for: .normal)
             actionButton.backgroundColor = .systemBlue
             actionButton.isEnabled = true
@@ -265,6 +411,13 @@ class VideoTableViewCell: UITableViewCell {
         formatter.dateStyle = .short
         formatter.timeStyle = .short
         return formatter.string(from: date)
+    }
+    
+    func updateProgress(_ progress: Float) {
+        circularProgressView.animateProgress(to: progress)
+        progressPercentageLabel.text = "\(Int(progress * 100))%"
+        progressView.progress = progress
+        progressLabel.text = "\(Int(progress * 100))%"
     }
     
     @objc private func actionButtonTapped() {
