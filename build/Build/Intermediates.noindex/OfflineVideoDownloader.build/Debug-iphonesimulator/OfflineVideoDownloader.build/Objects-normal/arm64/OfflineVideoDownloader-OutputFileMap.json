@@ -1,0 +1,118 @@
+{
+  "" : {
+    "diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/OfflineVideoDownloader-master.dia",
+    "emit-module-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/OfflineVideoDownloader-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/OfflineVideoDownloader-master-emit-module.dia",
+    "swift-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/OfflineVideoDownloader-master.swiftdeps"
+  },
+  "/Users/narayanan/Documents/OfflineVideoDownloader/AppDelegate/AppDelegate.swift" : {
+    "const-values" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/AppDelegate.swiftconstvalues",
+    "dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/AppDelegate.d",
+    "diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/AppDelegate.dia",
+    "index-unit-output-path" : "/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/AppDelegate.o",
+    "llvm-bc" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/AppDelegate.bc",
+    "object" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/AppDelegate.o",
+    "swift-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/AppDelegate.swiftdeps",
+    "swiftmodule" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/AppDelegate~partial.swiftmodule"
+  },
+  "/Users/narayanan/Documents/OfflineVideoDownloader/AppDelegate/SceneDelegate.swift" : {
+    "const-values" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/SceneDelegate.swiftconstvalues",
+    "dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/SceneDelegate.d",
+    "diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/SceneDelegate.dia",
+    "index-unit-output-path" : "/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/SceneDelegate.o",
+    "llvm-bc" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/SceneDelegate.bc",
+    "object" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/SceneDelegate.o",
+    "swift-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/SceneDelegate.swiftdeps",
+    "swiftmodule" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/SceneDelegate~partial.swiftmodule"
+  },
+  "/Users/narayanan/Documents/OfflineVideoDownloader/UI/Video/Cell/VideoTableViewCell.swift" : {
+    "const-values" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoTableViewCell.swiftconstvalues",
+    "dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoTableViewCell.d",
+    "diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoTableViewCell.dia",
+    "index-unit-output-path" : "/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoTableViewCell.o",
+    "llvm-bc" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoTableViewCell.bc",
+    "object" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoTableViewCell.o",
+    "swift-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoTableViewCell.swiftdeps",
+    "swiftmodule" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoTableViewCell~partial.swiftmodule"
+  },
+  "/Users/narayanan/Documents/OfflineVideoDownloader/UI/Video/View/VideoListViewController.swift" : {
+    "const-values" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoListViewController.swiftconstvalues",
+    "dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoListViewController.d",
+    "diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoListViewController.dia",
+    "index-unit-output-path" : "/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoListViewController.o",
+    "llvm-bc" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoListViewController.bc",
+    "object" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoListViewController.o",
+    "swift-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoListViewController.swiftdeps",
+    "swiftmodule" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/VideoListViewController~partial.swiftmodule"
+  },
+  "/Users/narayanan/Documents/OfflineVideoDownloader/WebServiceManger/ DownloadedVideo+Extensions.swift" : {
+    "const-values" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/ DownloadedVideo+Extensions.swiftconstvalues",
+    "dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/ DownloadedVideo+Extensions.d",
+    "diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/ DownloadedVideo+Extensions.dia",
+    "index-unit-output-path" : "/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/ DownloadedVideo+Extensions.o",
+    "llvm-bc" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/ DownloadedVideo+Extensions.bc",
+    "object" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/ DownloadedVideo+Extensions.o",
+    "swift-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/ DownloadedVideo+Extensions.swiftdeps",
+    "swiftmodule" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/ DownloadedVideo+Extensions~partial.swiftmodule"
+  },
+  "/Users/narayanan/Documents/OfflineVideoDownloader/WebServiceManger/BackgroundDownloadManager.swift" : {
+    "const-values" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/BackgroundDownloadManager.swiftconstvalues",
+    "dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/BackgroundDownloadManager.d",
+    "diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/BackgroundDownloadManager.dia",
+    "index-unit-output-path" : "/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/BackgroundDownloadManager.o",
+    "llvm-bc" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/BackgroundDownloadManager.bc",
+    "object" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/BackgroundDownloadManager.o",
+    "swift-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/BackgroundDownloadManager.swiftdeps",
+    "swiftmodule" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/BackgroundDownloadManager~partial.swiftmodule"
+  },
+  "/Users/narayanan/Documents/OfflineVideoDownloader/WebServiceManger/CoreDataManager.swift" : {
+    "const-values" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/CoreDataManager.swiftconstvalues",
+    "dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/CoreDataManager.d",
+    "diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/CoreDataManager.dia",
+    "index-unit-output-path" : "/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/CoreDataManager.o",
+    "llvm-bc" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/CoreDataManager.bc",
+    "object" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/CoreDataManager.o",
+    "swift-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/CoreDataManager.swiftdeps",
+    "swiftmodule" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/CoreDataManager~partial.swiftmodule"
+  },
+  "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/DerivedSources/CoreDataGenerated/OfflineVideoDownloader/DownloadedVideo+CoreDataClass.swift" : {
+    "const-values" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataClass.swiftconstvalues",
+    "dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataClass.d",
+    "diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataClass.dia",
+    "index-unit-output-path" : "/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataClass.o",
+    "llvm-bc" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataClass.bc",
+    "object" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataClass.o",
+    "swift-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataClass.swiftdeps",
+    "swiftmodule" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataClass~partial.swiftmodule"
+  },
+  "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/DerivedSources/CoreDataGenerated/OfflineVideoDownloader/DownloadedVideo+CoreDataProperties.swift" : {
+    "const-values" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataProperties.swiftconstvalues",
+    "dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataProperties.d",
+    "diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataProperties.dia",
+    "index-unit-output-path" : "/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataProperties.o",
+    "llvm-bc" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataProperties.bc",
+    "object" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataProperties.o",
+    "swift-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataProperties.swiftdeps",
+    "swiftmodule" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/DownloadedVideo+CoreDataProperties~partial.swiftmodule"
+  },
+  "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/DerivedSources/CoreDataGenerated/OfflineVideoDownloader/OfflineVideoDownloader+CoreDataModel.swift" : {
+    "const-values" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/OfflineVideoDownloader+CoreDataModel.swiftconstvalues",
+    "dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/OfflineVideoDownloader+CoreDataModel.d",
+    "diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/OfflineVideoDownloader+CoreDataModel.dia",
+    "index-unit-output-path" : "/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/OfflineVideoDownloader+CoreDataModel.o",
+    "llvm-bc" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/OfflineVideoDownloader+CoreDataModel.bc",
+    "object" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/OfflineVideoDownloader+CoreDataModel.o",
+    "swift-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/OfflineVideoDownloader+CoreDataModel.swiftdeps",
+    "swiftmodule" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/OfflineVideoDownloader+CoreDataModel~partial.swiftmodule"
+  },
+  "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/narayanan/Documents/OfflineVideoDownloader/build/Build/Intermediates.noindex/OfflineVideoDownloader.build/Debug-iphonesimulator/OfflineVideoDownloader.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>11</integer>
+	<key>logs</key>
+	<dict>
+		<key>F4BBC3C8-7AB7-441F-AA16-077982C138CD</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>F4BBC3C8-7AB7-441F-AA16-077982C138CD.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>W</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>6</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>OfflineVideoDownloader project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>OfflineVideoDownloader</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project OfflineVideoDownloader with scheme OfflineVideoDownloader and configuration Debug</string>
+			<key>timeStartedRecording</key>
+			<real>778750716.59698796</real>
+			<key>timeStoppedRecording</key>
+			<real>778750781.25808501</real>
+			<key>title</key>
+			<string>Building project OfflineVideoDownloader with scheme OfflineVideoDownloader and configuration Debug</string>
+			<key>uniqueIdentifier</key>
+			<string>F4BBC3C8-7AB7-441F-AA16-077982C138CD</string>
+		</dict>
+	</dict>
+</dict>
+</plist>
